@@ -1,5 +1,5 @@
-const NAME = "molar-6419f7f1d356";
-addEventListener("install", (e) => e.waitUntil(caches.open(NAME).then((c) => c.addAll(["./","assets/index-e0BICDHc.js","assets/baloo-2-latin-ext-wght-normal-Dz43yst_.woff2","assets/baloo-2-latin-wght-normal-B_TVFhwJ.woff2","assets/index-D3o5gWzv.css","assets/onest-latin-ext-wght-normal-QAhDxQuo.woff2","assets/onest-latin-wght-normal-Dun_Rd-l.woff2","icon-192.png","icon-512.png","icon-maskable.png","manifest.webmanifest","molar.svg"])).then(() => skipWaiting())));
+const NAME = "molar-8f8cb9a3198b";
+addEventListener("install", (e) => e.waitUntil(caches.open(NAME).then((c) => c.addAll(["./","assets/index-BE2XlG1U.js","assets/baloo-2-latin-ext-wght-normal-Dz43yst_.woff2","assets/baloo-2-latin-wght-normal-B_TVFhwJ.woff2","assets/index-DtKkmYb8.css","assets/onest-latin-ext-wght-normal-QAhDxQuo.woff2","assets/onest-latin-wght-normal-Dun_Rd-l.woff2","icon-192.png","icon-512.png","icon-maskable.png","manifest.webmanifest","molar.svg"])).then(() => skipWaiting())));
 addEventListener("activate", (e) => e.waitUntil(caches.keys().then((all) => Promise.all(all.filter((n) => n.startsWith("molar-") && n !== NAME).map((n) => caches.delete(n)))).then(() => clients.claim())));
 // Files are named by content, so a "Vary: Origin" header must not hide the saved copy.
 const saved = (r) => caches.match(r, { ignoreVary: true });
